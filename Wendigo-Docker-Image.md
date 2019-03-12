@@ -21,10 +21,8 @@ RUN npm install wendigo && npm cache clean --force
 Using official image
 
 ```dockerfile
-FROM angrykoala/wendigo
+FROM angrykoala/wendigo 
 
-# Using a workdir for your app
-WORKDIR /app
 
 COPY package*.json .
 # Copies wendigo dependency from official image
