@@ -1,6 +1,8 @@
 Wendigo is agnostic of where it is running, so nothing special is required to use it with a [mocha](https://mochajs.org/) suite setup. In this example we will see how to setup a simple test on web using mocha.
 
 ### Install dependencies. 
+Initialize a node project with `npm init` in the folder you want your tests to be.
+
 At the very least, you'll need mocha and wendigo. In your project, run `npm install --save-dev wendigo mocha`
 
 ### Run you server
