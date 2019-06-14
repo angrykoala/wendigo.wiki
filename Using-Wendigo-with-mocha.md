@@ -18,9 +18,6 @@ describe("My Test Suite", function() { // Cannot use arrow function due to mocha
   this.timeout(5000); // recommended timeout of 5s per test
   let app;
   let browser;
-  // before((done) => {
-  //  Here you could start your express server if you don't have your webpage already up
-  // });
 
   beforeEach(async() => {
     // It is recommended to start a new browser on each time, to make sure it is clean from previous test, but same browser could be used between multiple test cases to reduce time
