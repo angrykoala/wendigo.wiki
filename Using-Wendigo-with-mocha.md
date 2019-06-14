@@ -6,22 +6,21 @@ Initialize a node project with `npm init` in the folder you want your tests to b
 At the very least, you'll need mocha and wendigo. In your project, run `npm install --save-dev wendigo mocha`
 
 ### Run you server
-You'll need to either have your server running on a public url, or run it locally. You can run it independently of the test or running as part of your suite, in this example we will assume an express server is used.
+You'll need to either have your server running on a public url, or run it locally. You can run it independently of the test or running as part of your suite, in this example we will assume there is a web already running locally.
 
 ### Writing Tests
 Just use Wendigo along mocha:
 
 ```js
 const Wendigo = require('wendigo');
-const server= require('../server.js'); // express server
 
 describe("My Test Suite", function() { // Cannot use arrow function due to mocha's this.timeout
   this.timeout(5000); // recommended timeout of 5s per test
   let app;
   let browser;
-  before((done) => {
-    app = server.listen(1234, done); // Start our server
-  });
+  // before((done) => {
+  //  Here you could start your express server if you don't have your webpage already up
+  // });
 
   beforeEach(async() => {
     // It is recommended to start a new browser on each time, to make sure it is clean from previous test, but same browser could be used between multiple test cases to reduce time
@@ -34,7 +33,6 @@ describe("My Test Suite", function() { // Cannot use arrow function due to mocha
 
   after(async() => {
     await Wendigo.stop(); // Makes sure all browsers are closed
-    app.close(); // closes server
   });
 
   it("Check Home Title", async () => {
