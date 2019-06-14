@@ -20,7 +20,7 @@ describe("My Test Suite", function() { // Cannot use arrow function due to mocha
   let browser;
 
   beforeEach(async() => {
-    // It is recommended to start a new browser on each time, to make sure it is clean from previous test, but same browser could be used between multiple test cases to reduce time
+    // It is recommended to start a new browser on each test case, to make sure it is clean from previous test, but same browser could be used between multiple test cases to reduce time
     browser = await Wendigo.createBrowser();
   });
 
