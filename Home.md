@@ -1,8 +1,12 @@
 Welcome to the Wendigo Wiki. Remember to check the [readme](https://github.com/angrykoala/wendigo#readme) for the updated docs
 
-## Resources
+## Guides
 
 * [Getting Started](https://github.com/angrykoala/wendigo/wiki/Getting-Started)
 * [Using Wendigo With Mocha](https://github.com/angrykoala/wendigo/wiki/Using-Wendigo-with-mocha)
+* [Writing a Wendigo Plugin](https://github.com/angrykoala/wendigo/wiki/Writing-a-Wendigo-Plugin)
+
+## Resources
+
 * [Wendigo Docker Image](https://github.com/angrykoala/wendigo/wiki/Wendigo-Docker-Image)
 * [Wendigo Documentation](https://github.com/angrykoala/wendigo/blob/master/README.md)
