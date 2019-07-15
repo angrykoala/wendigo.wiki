@@ -1,5 +1,3 @@
-# Writing A Plugin
-
 > The repository https://github.com/angrykoala/wendigo-plugin provides a template to ease the creation of a new plugin
 
 To write a plugin you must write classes defining the new methods and then registering them in Wendigo with `registerPlugin` before creating a browser.
@@ -93,7 +91,7 @@ Wendigo.registerPlugin("koalafied", MyPlugin, MyPluginAssertions);
 browser.assert.koalafied(); // note the assertion is called directly
 ```
 
-### Publishing a plugin
+## Publishing a plugin
 If you want to create a new plugin and publish it in the npm store. Please, follow these steps:
 
 1. Make sure your package exports a single object compatible with the interface described above to make it easier to import. Do not export the classes individually.
