@@ -91,7 +91,7 @@ Wendigo.registerPlugin("koalafied", MyPlugin, MyPluginAssertions);
 browser.assert.koalafied(); // note the assertion is called directly
 ```
 
-## Publishing a plugin
+## Publishing it!
 If you want to create a new plugin and publish it in the npm store. Please, follow these steps:
 
 1. Make sure your package exports a single object compatible with the interface described above to make it easier to import. Do not export the classes individually.
