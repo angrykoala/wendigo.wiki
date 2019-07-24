@@ -10,3 +10,7 @@ Welcome to the Wendigo Wiki. Remember to check the [readme](https://github.com/a
 
 * [Wendigo Docker Image](https://github.com/angrykoala/wendigo/wiki/Wendigo-Docker-Image)
 * [Wendigo Documentation](https://github.com/angrykoala/wendigo/blob/master/README.md)
+
+## Related Resources
+
+* [I needed browser automation for testing, so I obviously wrote my own tool](https://dev.to/angrykoala/i-needed-browser-automation-for-testing-so-i-obviously-wrote-my-own-tool-1939)
