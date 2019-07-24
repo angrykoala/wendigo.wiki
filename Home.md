@@ -14,3 +14,4 @@ Welcome to the Wendigo Wiki. Remember to check the [readme](https://github.com/a
 ## Related Resources
 
 * [I needed browser automation for testing, so I obviously wrote my own tool](https://dev.to/angrykoala/i-needed-browser-automation-for-testing-so-i-obviously-wrote-my-own-tool-1939)
+* [Wendigo and other monsters](https://github.com/angrykoala/wendigo-and-other-monsters)
