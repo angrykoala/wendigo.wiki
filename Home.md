@@ -5,6 +5,7 @@ Welcome to the Wendigo Wiki. Remember to check the [readme](https://github.com/a
 * [Getting Started](https://github.com/angrykoala/wendigo/wiki/Getting-Started)
 * [Using Wendigo With Mocha](https://github.com/angrykoala/wendigo/wiki/Using-Wendigo-with-mocha)
 * [Writing a Wendigo Plugin](https://github.com/angrykoala/wendigo/wiki/Writing-a-Wendigo-Plugin)
+* [Using Wendigo with TypeScript](https://github.com/angrykoala/wendigo/wiki/Using-Wendigo-with-TypeScript)
 
 ## Resources
 
